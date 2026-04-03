@@ -1,0 +1,24 @@
+{
+  "name": "crud-operations",
+  "version": "1.0.0",
+  "description": "RESTful CRUD API for users with Express.js and in-memory storage",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "keywords": [
+    "express",
+    "crud",
+    "api",
+    "rest"
+  ],
+  "author": "",
+  "license": "ISC"
+}
